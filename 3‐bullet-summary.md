@@ -1,10 +1,12 @@
-**# 2025/10/21**
+# **2025/10/21**
 
-**# Picking Norms for Channels**
+# **Picking Norms for Channels**
 Picking Norms for channels (where decisions live), response times, meeting etiquette,
 PR (Pull Request) tone.
+
 ## Context
 This section will go over our working agreements
+
 ## Content
 Transparency & Information Sharing
 - Be honest about time constraints and any difficulties you occur.
@@ -27,17 +29,18 @@ Meeting Etiquette
 - Make sure you arrive with a clear agenda of what we will be doing in the Lab
 - Respect other peoples schedules by ending and begenning meetings on time
 
-**# End Summary (Mini Discussion)**
-Annike
-- Better UI Layout
-- Adding filters to find genres of movies (Reccomended, Horror, etc)
 
-Michelle
-- Font styles
+# **End Summary (Mini Discussion)**
+> Annike
+> - Better UI Layout
+> - Adding filters to find genres of movies (Reccomended, Horror, etc)
 
-Shnoram
-- Fixing the margins for the images and texts to represent a cleaner visual look.
--Search tab to find specific movies
+> Michelle
+> - Font styles
 
-Fatoumata
-- Not Present (2025/10/21)
+> Shnoram
+> - Fixing the margins for the images and texts to represent a cleaner visual look.
+> - Search tab to find specific movies
+
+> Fatoumata
+> - Not Present (2025/10/21)
